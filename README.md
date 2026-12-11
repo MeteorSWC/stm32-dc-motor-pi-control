@@ -71,4 +71,12 @@ stm32-dc-motor-pi-control/
 - **VS Code + EIDE**: Open `USER/LED.code-workspace` with the EIDE extension (ARM Compiler 5 / AC5) and click **Build** → **Flash (ST-Link)**.
 - **Keil MDK-ARM**: Open `USER/LED.uvprojx`, install `Keil.STM32F1xx_DFP` if required, and build target `LED`.
 
-> **Note**: Third-party proprietary board-vendor helper files originally bundled in the template were replaced with clean MIT-licensed implementations (`SYSTEM/delay/` and `SYSTEM/sys/`).
+> **Note**: Third-party proprietary board-vendor helper files originally bundled in the template were replaced with clean MIT-licensed implementations (`SYSTEM/delay/`, `SYSTEM/sys/`, and `HARDWARE/LED/`).
+
+---
+
+## License & Attributions
+
+The **MIT License** (see [LICENSE](LICENSE)) applies only to the author's original application code and clean-room implementations: the closed-loop/open-loop PI speed controller and 16-bit encoder wrap-around accumulation (`USER/stm32f10x_it.c`), interactive UART CLI (`USER/main.c`), interrupt-driven ring-buffer `USART2` driver (`SYSTEM/usart/usart2.*`), `PWM_SetPercent()` extension, and clean-room `SYSTEM/delay/`, `SYSTEM/sys/`, and `HARDWARE/LED/` drivers.
+
+The base peripheral initialization boilerplate in `HARDWARE/ENCODER/`, `HARDWARE/Motor/`, and `HARDWARE/tmr/` is adapted from an undergraduate Motion Control course starter template (retained with original attribution; not re-licensed under MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for STMicroelectronics STM32F10x Standard Peripheral Library, ARM CMSIS, and course starter template attributions.
