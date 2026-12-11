@@ -1,0 +1,42 @@
+# Build outputs
+OBJ/
+**/build/
+**/Listings/
+**/Objects/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.s19
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*.iex
+*.tra
+
+# Keil user/session files
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvopt
+*.bak
+*.scvd
+*.dbgconf
+JLinkSettings.ini
+JLinkLog.txt
+
+# EIDE / VS Code local caches
+**/.eide/env.ini
+**/.eide/log/
+*.old
+*.db
+*.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
